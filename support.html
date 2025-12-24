@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Destek | Teknorum</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="logo">Teknorum</div>
+            <nav class="nav">
+                <a href="index.html" class="nav-link">Ana Sayfa</a>
+                <a href="support.html" class="nav-link active">Destek</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero hero-general">
+        <div class="container">
+            <h1 class="hero-title">Destek Merkezi</h1>
+            <p style="text-align: center; font-size: 1.2rem; color: rgba(255, 255, 255, 0.9); max-width: 700px; margin: 0 auto;">Size nasıl yardımcı olabiliriz? Sorularınız, geri bildirimleriniz veya destek talepleriniz için bizimle iletişime geçin.</p>
+        </div>
+    </section>
+
+    <main class="main-content">
+        <div class="container">
+            <section class="content-section contact-form-section">
+                <h2 style="text-align: center;">İletişim Formu</h2>
+                <p style="text-align: center; margin-bottom: 2rem;">Aşağıdaki formu doldurarak bizimle iletişime geçebilirsiniz. En kısa sürede size geri dönüş yapacağız.</p>
+                
+                <form class="contact-form">
+                    <div class="form-group">
+                        <label for="name">Ad Soyad *</label>
+                        <input type="text" id="name" name="name" required placeholder="Adınızı ve soyadınızı girin">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">E-posta *</label>
+                        <input type="email" id="email" name="email" required placeholder="ornek@email.com">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone">Telefon</label>
+                        <input type="tel" id="phone" name="phone" placeholder="+90 (5XX) XXX XX XX">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="subject">Konu *</label>
+                        <select id="subject" name="subject" required>
+                            <option value="">Bir konu seçin</option>
+                            <option value="genel">Genel Soru</option>
+                            <option value="teknik">Teknik Destek</option>
+                            <option value="is-birligi">İş Birliği</option>
+                            <option value="geri-bildirim">Geri Bildirim</option>
+                            <option value="diger">Diğer</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Mesajınız *</label>
+                        <textarea id="message" name="message" required placeholder="Mesajınızı buraya yazın..."></textarea>
+                    </div>
+
+                    <button type="submit" class="submit-btn">Gönder</button>
+                </form>
+            </section>
+
+            <section class="content-section">
+                <h2 style="text-align: center;">Diğer İletişim Yolları</h2>
+                <div class="info-boxes">
+                    <div class="info-box">
+                        <div class="info-box-icon">
+                            <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
+                            </svg>
+                        </div>
+                        <h3>E-posta</h3>
+                        <p>destek@teknorum.com</p>
+                        <p style="margin-top: 0.5rem;">7/24 destek için</p>
+                    </div>
+
+                    <div class="info-box">
+                        <div class="info-box-icon">
+                            <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/>
+                            </svg>
+                        </div>
+                        <h3>Telefon</h3>
+                        <p>+90 (212) 555 01 23</p>
+                        <p style="margin-top: 0.5rem;">Hafta içi 09:00 - 18:00</p>
+                    </div>
+
+                    <div class="info-box">
+                        <div class="info-box-icon">
+                            <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/>
+                                <circle cx="12" cy="10" r="3"/>
+                            </svg>
+                        </div>
+                        <h3>Adres</h3>
+                        <p>Teknoloji Vadisi, No: 42</p>
+                        <p style="margin-top: 0.5rem;">İstanbul, Türkiye</p>
+                    </div>
+
+                    <div class="info-box">
+                        <div class="info-box-icon">
+                            <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="12" cy="12" r="10"/>
+                                <path d="M12 16v-4M12 8h.01"/>
+                            </svg>
+                        </div>
+                        <h3>SSS</h3>
+                        <p>Sık sorulan sorular</p>
+                        <p style="margin-top: 0.5rem;"><a href="#" style="color: var(--primary-color); text-decoration: none;">SSS'ye git</a></p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="content-section">
+                <h2>Sık Sorulan Sorular</h2>
+                
+                <div class="faq-section">
+                    <div class="faq-item">
+                        <h3>Yapay zeka hizmetleriniz hangi sektörlere yönelik?</h3>
+                        <p>Yapay zeka çözümlerimiz, finans, sağlık, e-ticaret, üretim, eğitim ve daha birçok sektöre özel olarak tasarlanabilir. Her sektörün kendine özgü ihtiyaçlarına göre özelleştirilebilir çözümler sunuyoruz.</p>
+                    </div>
+
+                    <div class="faq-item">
+                        <h3>Destek ekibinize nasıl ulaşabilirim?</h3>
+                        <p>Yukarıdaki iletişim formunu doldurarak, e-posta göndererek veya telefon ile bize ulaşabilirsiniz. Ayrıca 7/24 çevrimiçi sohbet desteğimiz mevcuttur.</p>
+                    </div>
+
+                    <div class="faq-item">
+                        <h3>AI çözümlerinizi kendi sistemimize entegre edebilir miyiz?</h3>
+                        <p>Evet, AI çözümlerimiz API'ler ve entegrasyon araçları ile mevcut sistemlerinize kolayca entegre edilebilir. Teknik ekibimiz entegrasyon sürecinde size tam destek sağlar.</p>
+                    </div>
+
+                    <div class="faq-item">
+                        <h3>Veri güvenliği nasıl sağlanıyor?</h3>
+                        <p>Tüm verileriniz uluslararası güvenlik standartlarına uygun şekilde şifrelenir ve korunur. GDPR ve diğer veri koruma yönetmeliklerine tam uyum sağlıyoruz.</p>
+                    </div>
+
+                    <div class="faq-item">
+                        <h3>Eğitim ve dokümantasyon desteği sunuyor musunuz?</h3>
+                        <p>Evet, tüm çözümlerimiz için kapsamlı dokümantasyon, video eğitimler ve canlı eğitim oturumları sunuyoruz. Ekibinizin hızla adaptasyon sağlaması için gerekli tüm kaynakları sağlıyoruz.</p>
+                    </div>
+
+                    <div class="faq-item">
+                        <h3>Ücretsiz deneme sunuyor musunuz?</h3>
+                        <p>Evet, çoğu çözümümüz için 30 günlük ücretsiz deneme imkanı sunuyoruz. Deneme süresince tüm özelliklere tam erişim ve destek hizmeti alırsınız.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="cta-section">
+                <div class="cta-box">
+                    <h2>Hala Sorunuz mu Var?</h2>
+                    <p>Ekibimiz size yardımcı olmak için burada. İhtiyacınız olan desteği almak için bizimle iletişime geçin.</p>
+                    <div class="cta-buttons">
+                        <a href="index.html" class="btn btn-primary">Ana Sayfaya Dön</a>
+                        <a href="#" class="btn btn-secondary">Canlı Sohbet Başlat</a>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Teknorum</h3>
+                    <p>Yapay zeka ve teknoloji dünyasındaki en son gelişmeleri keşfedin.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Hızlı Bağlantılar</h3>
+                    <ul>
+                        <li><a href="index.html">Ana Sayfa</a></li>
+                        <li><a href="support.html">Destek</a></li>
+                        <li><a href="index.html#hakkimizda">Hakkımızda</a></li>
+                        <li><a href="index.html#iletisim">İletişim</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Yasal</h3>
+                    <ul>
+                        <li><a href="privacy.html" target="_blank">Gizlilik Politikası</a></li>
+                        <li><a href="terms.html" target="_blank">Kullanım Koşulları</a></li>
+                        <li><a href="cookies.html" target="_blank">Çerez Politikası</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Teknorum. Tüm hakları saklıdır.</p>
+            </div>
+        </div>
+    </footer>
+
+    <style>
+        .faq-section {
+            margin-top: 2rem;
+        }
+
+        .faq-item {
+            background-color: var(--bg-light);
+            padding: 1.5rem;
+            border-radius: 8px;
+            margin-bottom: 1.5rem;
+            border-left: 4px solid var(--primary-color);
+        }
+
+        .faq-item h3 {
+            font-size: 1.2rem;
+            color: var(--text-color);
+            margin-bottom: 1rem;
+        }
+
+        .faq-item p {
+            font-size: 1rem;
+            color: var(--text-light);
+            margin: 0;
+            line-height: 1.6;
+        }
+
+        .contact-form {
+            background-color: var(--bg-light);
+            padding: 2rem;
+            border-radius: 8px;
+        }
+    </style>
+</body>
+</html>
